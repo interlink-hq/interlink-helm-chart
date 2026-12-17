@@ -7,6 +7,35 @@ entries:
           description: Add SSH-based port forwarding for exposed pod ports without requiring compute nodes to access the internet.
     apiVersion: v2
     appVersion: 0.6.0
+    created: "2026-12-17T14:33:20.64115692Z"
+    description: Install interLink components and initiate your virtual node.
+    digest: 83fd307d0ec0c1b1acf5d2ae63cb3d276c88e1055c9ce11c66cb8aa75f2b6124
+    home: https://intertwin-eu.github.io/interLink/
+    keywords:
+    - virtual-kubelet
+    - kubernetes
+    - hybrid-cloud
+    - hpc
+    - batch-computing
+    - interlink
+    kubeVersion: '>=1.20.0-0'
+    maintainers:
+    - name: interTwin-eu
+      url: https://github.com/interTwin-eu
+    name: interlink
+    sources:
+    - https://github.com/interTwin-eu/interLink
+    - https://github.com/interTwin-eu/interlink-helm-chart
+    type: application
+    urls:
+    - https://github.com/interlink-hq/interlink-helm-chart/releases/download/interlink-0.6.4/interlink-0.6.4.tgz
+    version: 0.6.4
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
+          description: Add SSH-based port forwarding for exposed pod ports without requiring compute nodes to access the internet.
+    apiVersion: v2
+    appVersion: 0.6.0
     created: "2026-11-26T07:45:49.456744367Z"
     description: Install interLink components and initiate your virtual node.
     digest: d2013893846e75b9d4e44940c0265ee4f3982f9eed22580785865f80f974bd58
@@ -295,4 +324,4 @@ entries:
     urls:
     - https://github.com/interTwin-eu/interlink-helm-chart/releases/download/interlink-0.1.0/interlink-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-26T07:45:49.456876163Z"
+generated: "2026-12-17T14:33:20.641289039Z"
